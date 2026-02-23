@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Elite Shooter</title>
+  <link rel="stylesheet" href="yaps.css">
+</head>
+<body>
+
+  <div id="home">
+    <div class="logo">
+      <img src="shooter.jpg" alt="Logo">
+      <h1>ELITE SHOOTER</h1>
+    </div>
+
+    <div class="setup-box">
+      <input type="text" id="username" placeholder="Nama Player...">
+      
+      <p>Pilih Level:</p>
+      <select id="level">
+        <option value="1500">Easy</option>
+        <option value="1000">Medium</option>
+        <option value="600">Hard</option>
+      </select>
+
+      <p>Pilih Senjata:</p>
+      <div class="gun-choice">
+        <label><input type="radio" name="gun" value="gun1.jpg" checked> <img src="gun1.jpg" width="50"></label>
+        <label><input type="radio" name="gun" value="gun2.jpg"> <img src="gun2.jpg" width="50"></label>
+      </div>
+
+      <p>Pilih Target:</p>
+      <div class="target-choice">
+        <label><input type="radio" name="target" value="target1.jpg" checked> <img src="target1.jpg" width="40"></label>
+        <label><input type="radio" name="target" value="target2.jpg"> <img src="target2.jpg" width="40"></label>
+        <label><input type="radio" name="target" value="target3.jpg"> <img src="target3.jpg" width="40"></label>
+      </div>
+
+      <div class="buttons">
+        <button id="playBtn">START GAME</button>
+        <button id="instructionBtn">HOW TO PLAY</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="game" class="hidden">
+    <div class="hud">
+      <div>Score: <span id="score">0</span></div>
+      <button id="quitBtn">QUIT</button>
+    </div>
+    <div id="gameArea"></div>
+    <img id="selectedGun" class="gun-view" src="" alt="Gun">
+  </div>
+
+  <div id="instructionModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Cara Bermain 🎮</h2>
+      <hr>
+      <ol>
+        <li>Masukkan **Nama Player** kamu di kolom tersedia.</li>
+        <li>Pilih **Level** untuk mengatur kecepatan target.</li>
+        <li>Pilih **Senjata** dan jenis **Target** yang kamu sukai.</li>
+        <li>Klik **START GAME** untuk masuk ke medan pertempuran.</li>
+        <li>Gunakan kursor (pointer) untuk membidik dan **Klik Kiri** untuk menembak target!</li>
+        <li>Dapatkan skor sebanyak-banyaknya dan lihat efek ledakannya!</li>
+      </ol>
+      <p style="text-align: center; margin-top: 20px; font-weight: bold; color: #ff3e3e;">
+        SIAP MENJADI PENEMBAK ELITE?
+      </p>
+    </div>
+  </div>
+
+  <script src="oke.js"></script>
+</body>
+</html>
